@@ -9,3 +9,7 @@ python3 -m http.server 8000
 ```
 
 Screenshots and the clip in `assets/img` are the app running on a Pixel 9. The fonts in `assets/fonts` are Google Sans Flex (OFL), the same instances the app ships.
+
+## Author
+
+Built by [Hassan Aziz](https://hassandev.me).
