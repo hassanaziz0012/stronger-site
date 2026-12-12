@@ -109,6 +109,7 @@
   /* ---- Entrances: parts of each chapter arrive in reading order ---- */
   const plan = [
     ['.hero-foot > *', 'rise'],
+    ['.watch-head > *, .watch-film', 'rise'],
     ['.try-label, .try-field, .answer-row, .examples', 'rise'], ['.try-clip', 'rise'],
     ['.t-head, .t-figure, .t-list, .t-say', 'rise'], ['.t-shot', 'open'],
     ['.import h2, .stage p, .import-note', 'rise'], ['.seg', 'grow'],
