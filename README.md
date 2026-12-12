@@ -12,6 +12,14 @@ python3 -m http.server 8000
 
 Screenshots and the clip in `assets/img` are the app running on a Pixel 9. The product video in `assets/video` is played by the section under the hero, with a poster frame and captions beside it. The fonts in `assets/fonts` are Google Sans Flex (OFL), the same instances the app ships.
 
+## Deploy
+
+```bash
+npx wrangler deploy
+```
+
+The site is a Cloudflare Worker with static assets. `worker.js` only handles the MP4s, answering range requests so the video can be seeked.
+
 ## Author
 
 Built by [Hassan Aziz](https://hassandev.me).

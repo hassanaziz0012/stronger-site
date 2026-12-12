@@ -1,0 +1,13 @@
+.git
+.gitignore
+.env
+.env*
+.vercel
+.vercelignore
+.wrangler
+.assetsignore
+.taste-skill
+node_modules
+README.md
+wrangler.jsonc
+worker.js
