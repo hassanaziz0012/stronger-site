@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stronger, a workout tracker for Android</title>
-<meta name="description" content="Stronger is a free workout tracker for Android in the spirit of Strong. Rest timer, live records, rep targets, plateau detection and Strong import. No account, no internet permission.">
+<meta name="description" content="Stronger is a free workout tracker for Android in the spirit of Strong. Rest timer, live records, rep targets, skill progressions and plateau detection. No account, no ads.">
 <meta property="og:title" content="Stronger, a workout tracker for Android">
-<meta property="og:description" content="Free, no account, no internet permission. Imports your Strong history.">
+<meta property="og:description" content="Free, open source, no account. Built to feel at home on a Pixel.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://stronger.hassandev.me/">
 <meta property="og:image" content="https://stronger.hassandev.me/assets/img/og.png">
@@ -28,7 +28,6 @@
   <nav class="top-links" aria-label="Sections">
     <a href="#watch">Watch</a>
     <a href="#features">What it notices</a>
-    <a href="#import">Import from Strong</a>
     <a href="#everything">Everything</a>
     <a href="#questions">Questions</a>
   </nav>
@@ -40,7 +39,7 @@
 <section class="chapter hero" id="hero" data-ink="#240407" data-btn="#240407" data-btn-ink="#fff0ef">
   <h1 class="hero-title"><span class="pale">Get</span> <span class="dark">Stronger</span></h1>
   <div class="hero-foot">
-    <p>A workout tracker for Android in the spirit of Strong, built to feel at home on a Pixel. Free, with no account and no internet permission.</p>
+    <p>A workout tracker for Android in the spirit of Strong, built to feel at home on a Pixel. Free, with no account and no ads.</p>
     <div class="hero-actions">
       <a class="btn btn-big" href="https://github.com/hassanaziz0012/stronger/releases/latest">Download APK</a>
       <a class="plain-link" href="https://github.com/hassanaziz0012/stronger">Read the source</a>
@@ -125,25 +124,6 @@
   </div>
 </section>
 
-<section class="chapter import" id="import" data-ink="#06281b" data-btn="#06281b" data-btn-ink="#c4f0d9">
-  <h2>Bring your Strong history</h2>
-  <div class="stages" data-ui>
-    <div class="stage s1" style="--grow:12">
-      <div class="seg"><span>About two minutes</span></div>
-      <p>First, download the APK and let Android install it.</p>
-    </div>
-    <div class="stage s2" style="--grow:6">
-      <div class="seg"><span>One minute</span></div>
-      <p>Then, in Strong, open Settings and choose Export data.</p>
-    </div>
-    <div class="stage s3" style="--grow:1">
-      <div class="seg"><span>Seconds</span></div>
-      <p>Last, pick that CSV in Stronger's Settings.</p>
-    </div>
-  </div>
-  <p class="import-note">Exercises are matched by name, unknown ones become custom exercises, and every record is recalculated. Importing the same file again skips the workouts already there.</p>
-</section>
-
 <section class="chapter everything" id="everything" data-ink="#240407" data-btn="#240407" data-btn-ink="#fff0ef">
   <div class="ev-head">
     <h2><span class="soft">Everything it does,</span> <span>tab by tab</span></h2>
@@ -221,10 +201,10 @@
       <div class="panel" role="tabpanel" id="p-data" aria-labelledby="tab-data">
         <h3 class="panel-title">Data</h3>
         <dl>
-          <div><dt>Strong import</dt><dd>Strong's CSV export, in both the older comma and newer semicolon formats.</dd></div>
           <div><dt>Backup</dt><dd>Everything, measurements included, to one JSON file you can restore on any phone.</dd></div>
           <div><dt>Units</dt><dd>kg or lb, default rest, weekly goal, bar weight and the plates you own.</dd></div>
-          <div><dt>Offline</dt><dd>The app has no internet permission. Your log stays on the phone unless you export it.</dd></div>
+          <div><dt>Works offline</dt><dd>Your log is stored on the phone. The app goes online for updates, the changelog and cloud sync.</dd></div>
+          <div><dt>Cloud sync</dt><dd>Optional. Mirror everything to a server you run yourself and browse it on the web.</dd></div>
           <div><dt>No account</dt><dd>Nothing to sign up for and nothing to sign in to.</dd></div>
         </dl>
       </div>
@@ -257,11 +237,11 @@
     </details>
     <details name="faq">
       <summary>Where does my data go?</summary>
-      <p>Nowhere. The app has no internet permission. Your log lives on your phone, Health Connect sync is optional, and backups are a JSON file you keep.</p>
+      <p>It's stored on your phone, and there is no Stronger account or company server. Cloud sync is off until you enter the address of a server you run yourself. Health Connect sync is optional too, and backups are a JSON file you keep. If Android's own backup is on, Google backs the app up like any other. The app also contacts GitHub when you check for updates or open the changelog.</p>
     </details>
     <details name="faq">
       <summary>Is this made by the Strong team?</summary>
-      <p>No. Stronger is an independent app made by someone who likes how Strong works. It reads Strong's CSV export and nothing else of theirs.</p>
+      <p>No. Stronger is an independent app made by someone who likes how Strong works.</p>
     </details>
     <details name="faq">
       <summary>Does it work in pounds?</summary>
@@ -290,7 +270,6 @@
     <div class="foot-cols">
       <ul>
         <li><a href="#features">What it notices</a></li>
-        <li><a href="#import">Import from Strong</a></li>
         <li><a href="#everything">Everything it does</a></li>
         <li><a href="#questions">Questions</a></li>
       </ul>
