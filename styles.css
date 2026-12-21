@@ -1,6 +1,6 @@
 /* Stronger landing page. Colour chapters: each section is one flat field.
    Colours are taken from the app as Material You paints it on the phone the
-   screenshots came from, plus one cool chapter for the import. */
+   screenshots came from. */
 
 @font-face { font-family: "GSF Round"; src: url("assets/fonts/gsf_r100_w800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
 @font-face { font-family: "GSF"; src: url("assets/fonts/gsf_r50_w400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
@@ -14,8 +14,6 @@
   --pink: #fcacab;
   --oxblood: #240407;
   --oxblood-up: #3a0d12;
-  --mint: #c4f0d9;
-  --pine: #06281b;
   --band: #ffe3e1;
 
   --display: "GSF Round", "Google Sans Flex", system-ui, sans-serif;
@@ -142,17 +140,6 @@ h2 { font-family: var(--display); font-weight: 800; font-size: var(--step-head);
 .t-say-b { grid-column: 7 / span 3; grid-row: 9 / span 3; background: var(--blush); color: var(--oxblood); }
 .t-say-c { grid-column: 10 / span 3; grid-row: 9 / span 3; }
 
-/* ---------- import ---------- */
-.import { background: var(--mint); color: var(--pine); }
-.stages { display: flex; gap: 6px; margin-top: 64px; }
-.stage { flex: var(--grow) 1 0; min-width: max(14%, 9.5em); }
-.seg { height: 22vh; min-height: 150px; border-radius: var(--r); padding: 20px 22px; font-family: var(--display); font-weight: 800; font-size: var(--step-lead); line-height: 1.05; letter-spacing: -0.02em; transform-origin: 0 50%; }
-.s1 .seg { background: var(--pine); color: var(--mint); }
-.s2 .seg { background: var(--rose); color: var(--oxblood); }
-.s3 .seg { background: var(--oxblood); color: var(--blush); }
-.stage p { margin-top: 16px; max-width: 24ch; font-weight: 500; }
-.import-note { margin-top: 56px; max-width: 58ch; font-size: var(--step-lead); line-height: 1.4; }
-
 /* ---------- everything ---------- */
 .everything { background: var(--paper); }
 .ev-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
@@ -223,8 +210,6 @@ h2 { font-family: var(--display); font-weight: 800; font-size: var(--step-head);
 /* ---------- entrances (only when script runs) ---------- */
 .js [data-rise] { opacity: 0; transform: translateY(26px); transition: opacity var(--t-reveal) var(--ease-out), transform var(--t-reveal) var(--ease-out); transition-delay: calc(var(--d, 0) * 80ms); }
 .js [data-rise].in { opacity: 1; transform: none; }
-.js [data-grow] { transform: scaleX(0.04); transition: transform 900ms var(--ease-out); transition-delay: calc(var(--d, 0) * 140ms); }
-.js [data-grow].in { transform: none; }
 .js [data-open] { clip-path: inset(0 0 100% 0 round 28px); transition: clip-path 1000ms var(--ease-soft); transition-delay: calc(var(--d, 0) * 80ms); }
 .js [data-open].in { clip-path: inset(0 0 0 0 round 28px); }
 .js .hero-title span { transform: translateY(0.5em); opacity: 0; animation: rise 900ms var(--ease-out) forwards; }
@@ -285,18 +270,6 @@ h2 { font-family: var(--display); font-weight: 800; font-size: var(--step-head);
   .t-figure p:last-child { font-size: var(--step-small); }
   .t-say { min-height: 150px; }
 
-  .stages { flex-direction: column; margin-top: 40px; }
-  .js .seg[data-grow] { transform: none; transition: none; }
-  .stage { flex: none; display: grid; min-width: 0; }
-  .seg { height: auto; min-height: 0; padding: 18px 20px 0; border-radius: var(--r) var(--r) 0 0; font-size: 22px; }
-  .s1 .seg { padding-top: 22px; min-height: 120px; }
-  .s2 .seg { min-height: 84px; }
-  .s3 .seg { min-height: 56px; }
-  .stage p { margin: 0; max-width: none; padding: 8px 20px 20px; border-radius: 0 0 var(--r) var(--r); }
-  .s1 p { background: var(--pine); color: var(--mint); }
-  .s2 p { background: var(--rose); color: var(--oxblood); }
-  .s3 p { background: var(--oxblood); color: var(--blush); }
-  .import-note { margin-top: 36px; }
 
   .ev-head { flex-direction: column; align-items: stretch; }
   .ev-body { display: block; margin-top: 32px; }
@@ -324,7 +297,7 @@ h2 { font-family: var(--display); font-weight: 800; font-size: var(--step-head);
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .js [data-rise], .js [data-grow], .js [data-open], .js .hero-title span, .js .hero-shot { transform: none; clip-path: none; opacity: 1; animation: none; transition: opacity 300ms ease; }
+  .js [data-rise], .js [data-open], .js .hero-title span, .js .hero-shot { transform: none; clip-path: none; opacity: 1; animation: none; transition: opacity 300ms ease; }
   .btn:hover, .get-link:hover .get-word, .t-shot:hover img, .foot-places a:hover { transform: none; }
   .answer-row.flash strong, .js .panel.swap dl > div, .faq details[open] p { animation: none; }
 }

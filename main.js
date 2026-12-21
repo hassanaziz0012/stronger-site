@@ -112,7 +112,6 @@
     ['.watch-head > *, .watch-film', 'rise'],
     ['.try-label, .try-field, .answer-row, .examples', 'rise'], ['.try-clip', 'rise'],
     ['.t-head, .t-figure, .t-list, .t-say', 'rise'], ['.t-shot', 'open'],
-    ['.import h2, .stage p, .import-note', 'rise'], ['.seg', 'grow'],
     ['.ev-head > *, .tabs button', 'rise'],
     ['.questions h2, .faq details', 'rise'],
     ['.get-sub, .get-word', 'rise'],
